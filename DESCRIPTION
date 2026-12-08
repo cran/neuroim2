@@ -1,7 +1,7 @@
 Package: neuroim2
 Type: Package
 Title: Data Structures for Brain Imaging Data
-Version: 0.19.1
+Version: 0.19.2
 LinkingTo: Rcpp, RcppArmadillo, RcppParallel
 Author: Bradley R Buchsbaum [aut, cre, cph]
 Authors@R: c(
@@ -49,6 +49,6 @@ BugReports: https://github.com/bbuchsbaum/neuroim2/issues
 Language: en-US
 Config/Needs/website: bbuchsbaum/albersdown
 NeedsCompilation: yes
-Packaged: 2026-10-06 22:03:41 UTC; bbuchsbaum
+Packaged: 2026-12-07 22:00:46 UTC; runner
 Repository: CRAN
-Date/Publication: 2026-10-07 00:10:02 UTC
+Date/Publication: 2026-12-08 03:30:02 UTC
